@@ -1,8 +1,8 @@
 # VOIDLIGHT — Deep Space Expedition
 
-![bounty](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)
-![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/015NB666/space-explorer-1/rank.svg)
-![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/015NB666/space-explorer-1/reward.svg)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/015NB666/space-explorer-1/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/015NB666/space-explorer-1/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 A complete 2D space exploration game, built for make.fun's
 "best-space-exploration-game-20261204-1200" bounty.
@@ -53,3 +53,7 @@ Planet layout is deterministic: a fixed-seed RNG (mulberry32, seed
 `a-cover.png` (ship, planets, fuel figure, discovery log in one frame),
 `b-scan.png` (scan in progress), `c-arrive.png` (just docked),
 `d-end.png` (fuel depleted, final score).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=j93ad3jx&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
