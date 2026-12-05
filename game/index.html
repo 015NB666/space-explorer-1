@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDLIGHT — Deep Space Expedition</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05070d;
+    color: #cfe3ff;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 14px 0 10px;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 0 4px 10px;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 4px;
+    color: #ffd166;
+  }
+  header span {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #7fa8d8;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    background: #070b16;
+    border: 1px solid #1d2f4d;
+    border-radius: 6px;
+  }
+  footer {
+    padding: 10px 4px 0;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: #8fb0d6;
+  }
+  footer b { color: #ffd166; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>VOIDLIGHT</h1>
+    <span>DEEP SPACE EXPEDITION &middot; SECTOR 7G</span>
+  </header>
+  <canvas id="game" width="1280" height="800"></canvas>
+  <footer>
+    <b>ARROWS / WASD</b> thrust &nbsp;&middot;&nbsp; <b>SPACE</b> scan &nbsp;&middot;&nbsp;
+    <b>R</b> restart &nbsp;&middot;&nbsp; Dock at a planet to refuel and log a discovery.
+    Fuel is finite — plan your route.
+  </footer>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
